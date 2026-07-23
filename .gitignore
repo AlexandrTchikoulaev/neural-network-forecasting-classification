@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+tuner_results/
+cnn_tuning/
+lstm_tuning/
+gru_tuning/
+transformer_tuning/
+*.weights.h5
+__pycache__/
